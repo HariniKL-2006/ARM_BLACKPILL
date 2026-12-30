@@ -1,0 +1,6 @@
+D:/VS CODE STM/ARM_BLACKPILL/build/Debug/CMakeFiles/BlackPill_HAT_ARM.dir
+D:/VS CODE STM/ARM_BLACKPILL/build/Debug/CMakeFiles/edit_cache.dir
+D:/VS CODE STM/ARM_BLACKPILL/build/Debug/CMakeFiles/rebuild_cache.dir
+D:/VS CODE STM/ARM_BLACKPILL/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir
+D:/VS CODE STM/ARM_BLACKPILL/build/Debug/cmake/stm32cubemx/CMakeFiles/edit_cache.dir
+D:/VS CODE STM/ARM_BLACKPILL/build/Debug/cmake/stm32cubemx/CMakeFiles/rebuild_cache.dir
